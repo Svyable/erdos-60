@@ -7,5 +7,5 @@ the review outcome lands. When and if it reopens, `Challenge.lean` /
 `Solution.lean` / `comparator.json` land with the attack, and the CI
 audit grows into the full axiom audit. -/
 
-/-- Scaffold marker: the first real content lands with the attack. -/
+/- Scaffold marker: the first real content lands with the attack. -/
 def Erdos60.scaffold : Unit := ()
