@@ -40,7 +40,7 @@ The full statement still needs the general supersaturation argument.
 
 ## Files
 
-- `Erdos60.lean` — scaffold root, intentionally empty (see its header).
+- `Erdos60.lean` — scaffold root, containing only a scaffold marker (see its header).
 - `research/60-WATCHPOST.md` — what to watch, what the review outcome
   means, and the attack shape if it reopens.
 - `formalization.yaml` — DRAFT Palomar metadata (fill repo/commit on tap).
